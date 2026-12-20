@@ -1,0 +1,25 @@
+# The apt packages Sunrise's jobs need from the room's Dyna CI runner image. That image is built outside this
+# repository and also serves the room's other repositories, so it may install more than this. GitHub-hosted and boat
+# runners install exactly this list (dyna-ci.yml's lint and verify), so they have what the pool has for Sunrise.
+# When the image's Containerfile changes, run tools/ci/check_runner_packages.py on it: it fails when the image lacks
+# any package listed here. tests/test_ci_boat.py keeps dyna_ci_deps.sh within this list.
+xvfb
+xauth
+x11-xkb-utils
+xkb-data
+pkg-config
+libasound2-dev
+libudev-dev
+libxkbcommon-x11-dev
+libwayland-dev
+libx11-xcb-dev
+libfontconfig-dev
+libvulkan-dev
+libxcursor1
+libxi6
+libxrandr2
+valgrind
+libc6-dbg
+gcc-mingw-w64-x86-64
+g++-mingw-w64-x86-64
+gh

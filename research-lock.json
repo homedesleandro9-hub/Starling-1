@@ -1,0 +1,61 @@
+{
+  "minecraft": {
+    "version": "26.3",
+    "manifest_sha1": "8696584e8d2da5726487597e6c5777480387ec22",
+    "accepted_manifest_sha1": [],
+    "accepted_manifest_note": "Other 26.3 version JSONs Mojang re-issued for the asset index alone, with the pinned libraries; none since the 25 Nov 2026 re-issue pinned above. The launcher (sunrise-launcher's src/sources.rs `Pins::read`) accepts a launcher's version JSON by its sha1: the pinned one or one of these; any other it downloads from Mojang, so offline it cannot prepare. sunrise-prepare and tools/lab.py accept by content (`libraries_sha256` below) and do not read this list. The files before 8696584e (11f1aefe, 4fe1aa1e, 702fe591, 61fff131, 5df1795e, 80608ff6, 9f67e10e, 969f7ab0, ead839cb) list lwjgl-freetype 3.4.3, which Mojang replaced for a security fix, so they are no longer accepted: the launcher downloads 8696584e instead, and sunrise-prepare refuses them.",
+    "client_sha1": "e877b6a07acd633fb3bb475002175cec036e7b87",
+    "server_sha1": "33680f5f2ac32864d6d7cf5e56a705fdb3e05f4c",
+    "libraries_sha256": "a7cd2a4fa972711a8a4c8e16a2032614e71b842ab3eb462caf63f6e0224262d3",
+    "libraries_note": "The sha256 of the version JSON's library downloads, each artifact's and classifier's `path sha1`, sorted, one per line (tools/lab.py libraries_digest). A version JSON with this entry's version, jars, Java major and libraries is the pinned one whatever its own sha1, so sunrise-prepare needs no change for a re-issue for the asset index alone; the launcher still needs its sha1 in `accepted_manifest_sha1`. Since the 25 Nov 2026 re-issue (8696584e) the libraries have Mojang's patched org.lwjgl:lwjgl-freetype:3.4.3-mojang-2.15.0 (the jar and its five natives) in place of 3.4.3, a security fix; the earlier set was 979d985b. A library change is a new pin, not an accepted re-issue: Sunrise does not keep accepting the library a security fix replaced.",
+    "java_component": "java-runtime-epsilon",
+    "java_index_sha1": "8265deaae99e5af99970dc19aabcd02695b32a56",
+    "java_major": 25
+  },
+  "vineflower": {
+    "version": "1.12.0",
+    "url": "https://github.com/Vineflower/vineflower/releases/download/1.12.0/vineflower-1.12.0.jar",
+    "sha256": "1dfcfe974395734fa467ce620661c7623d05ba83670de0529b1fbd63ff548b9d"
+  },
+  "rea": {
+    "package": "rea-agents",
+    "version": "6.4.0"
+  },
+  "jadx_headless_mcp": {
+    "version": "0.7.1",
+    "url": "https://github.com/1013503897/jadx-headless-mcp/releases/download/v0.7.1/jadx-headless-mcp-0.7.1-all.jar",
+    "sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75"
+  },
+  "java_runtimes": {
+    "note": "Mojang's Java runtimes for the old server jars that make the datafix sample worlds (tools/datafix_worlds.py). A component a platform lacks falls back to java-runtime-gamma.",
+    "linux": {
+      "jre-legacy": {
+        "version": "8u202",
+        "manifest_url": "https://piston-meta.mojang.com/v1/packages/c529f68a6febc042e71835a579f44d55a3717c46/manifest.json",
+        "manifest_sha1": "c529f68a6febc042e71835a579f44d55a3717c46"
+      },
+      "java-runtime-alpha": {
+        "version": "16.0.1.9.1",
+        "manifest_url": "https://piston-meta.mojang.com/v1/packages/3bfc5fdcc28d8897aa12f372ea98a9afeb11a813/manifest.json",
+        "manifest_sha1": "3bfc5fdcc28d8897aa12f372ea98a9afeb11a813"
+      },
+      "java-runtime-beta": {
+        "version": "17.0.15",
+        "manifest_url": "https://piston-meta.mojang.com/v1/packages/4be835c1384c4bf1ebcb5c3bfe999ad2b1fe88ac/manifest.json",
+        "manifest_sha1": "4be835c1384c4bf1ebcb5c3bfe999ad2b1fe88ac"
+      },
+      "java-runtime-gamma": {
+        "version": "17.0.15",
+        "manifest_url": "https://piston-meta.mojang.com/v1/packages/71651340afda9fe593026fa7c56b1d9e2dbc1292/manifest.json",
+        "manifest_sha1": "71651340afda9fe593026fa7c56b1d9e2dbc1292"
+      }
+    },
+    "mac-os-arm64": {
+      "java-runtime-gamma": {
+        "version": "17.0.15",
+        "manifest_url": "https://piston-meta.mojang.com/v1/packages/e0c8d5ccfe8cfb38075ff1b7f6352d7b03fd7868/manifest.json",
+        "manifest_sha1": "e0c8d5ccfe8cfb38075ff1b7f6352d7b03fd7868"
+      }
+    }
+  }
+}

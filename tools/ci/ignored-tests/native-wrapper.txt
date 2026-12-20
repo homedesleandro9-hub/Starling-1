@@ -1,0 +1,1 @@
+sunrise-native-build api::tests::wrapper_owns_holder_marker lib harness # Child-process linkage regression; daily prebuilt smoke covers the real SDK executable.

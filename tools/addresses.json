@@ -1,0 +1,74 @@
+{
+  "_doc": "docs/layers.md#built-in-addresses. Where each built-in outside address may be (tools/check_addresses.py). 'allowed' lists today's addresses outside a home: entries only go away or move with their code.",
+  "renamed_hosts": {
+    "playhorizon.dev": "playsunrise.net"
+  },
+  "homes": [
+    "crates/sunrise-addresses/src/lib.rs"
+  ],
+  "vanilla": {
+    "aka.ms": "vanilla's help links (CommonLinks), opened on a click",
+    "api.minecraftservices.com": "Minecraft services: profile, keys, certificates",
+    "discovery.minecraftservices.com": "MinecraftServicesEnvironment.PROD's discovery document",
+    "textures.minecraft.net": "skins and capes",
+    "sessionserver.mojang.com": "profiles and joins",
+    "pc.realms.minecraft.net": "Realms",
+    "java.frontend.realms.minecraft-services.net": "Realms",
+    "piston-meta.mojang.com": "version and Java runtime manifests",
+    "piston-data.mojang.com": "the pinned server jar and Java runtime files",
+    "launchermeta.mojang.com": "version and Java runtime manifests (older address)",
+    "resources.download.minecraft.net": "vanilla's assets",
+    "libraries.minecraft.net": "vanilla's libraries",
+    "login.live.com": "Microsoft sign-in, as the vanilla launcher",
+    "login.microsoftonline.com": "Microsoft sign-in, as the vanilla launcher",
+    "user.auth.xboxlive.com": "Xbox Live sign-in, as the vanilla launcher",
+    "xsts.auth.xboxlive.com": "Xbox Live sign-in, as the vanilla launcher",
+    "auth.xboxlive.com": "Xbox Live sign-in, as the vanilla launcher",
+    "www.microsoft.com": "Microsoft account links, as the vanilla launcher"
+  },
+  "not_addresses": {
+    "discord.com": "sunrise-server/src/discord.rs: the hosts a webhook URL the owner gives may have",
+    "discordapp.com": "sunrise-server/src/discord.rs: webhook URL hosts",
+    "ptb.discord.com": "sunrise-server/src/discord.rs: webhook URL hosts",
+    "canary.discord.com": "sunrise-server/src/discord.rs: webhook URL hosts",
+    "schemas.microsoft.com": "an XML namespace in a Windows manifest",
+    "schemas.xmlsoap.org": "a SOAP namespace in UPnP requests",
+    "www.apple.com": "a plist DTD",
+    "239.255.255.250": "the UPnP (SSDP) multicast group on the local network",
+    "sunrise.app": "the macOS app bundle's name",
+    "sunrise.mods.dev": "a translation key",
+    "crates/sunrise-attestation/src/lib.rs github.com": "Fulcio repository and workflow URI prefix matched locally, never contacted",
+    "crates/sunrise-attestation/src/lib.rs token.actions.githubusercontent.com": "OIDC issuer identity matched in a certificate, never contacted",
+    "crates/sunrise-jar-fetch/src/lib.rs modrinth.com": "Modrinth version page URL prefix matched locally, never contacted"
+  },
+  "allowed": [
+    "crates/sunrise-native-build/src/lib.rs codeload.github.com",
+    "crates/sunrise-port-pack/src/fetch.rs cdn.modrinth.com",
+    "crates/sunrise-port-pack/src/fetch.rs github.com",
+    "crates/sunrise-port-pack/src/fetch.rs gitlab.com",
+    "crates/sunrise-port-pack/src/fetch.rs raw.githubusercontent.com",
+    "crates/sunrise-port-pack/src/modrinth.rs api.modrinth.com",
+    "crates/sunrise-port-pack/src/worldgen.rs maven.neoforged.net",
+    "crates/sunrise-server/src/service.rs github.com",
+    "crates/sunrise-server/src/update.rs api.github.com",
+    "crates/sunrise-client-render/src/mods_screen.rs bugs.mojang.com",
+    "crates/sunrise-client-render/src/mods_screen.rs minecraft.net",
+    "crates/sunrise-mod-package/src/index.rs github.com",
+    "crates/sunrise-mod-package/src/index/registry.rs github.com",
+    "crates/sunrise-port-pack/src/fetch.rs maven.neoforged.net",
+    "crates/sunrise-port-pack/src/fetch.rs objects.githubusercontent.com",
+    "crates/sunrise-port-pack/src/fetch.rs release-assets.githubusercontent.com",
+    "crates/sunrise-telemetry-server/src/github.rs api.github.com",
+    "crates/sunrise-telemetry-server/src/github.rs github.com"
+  ],
+  "_fork_baselines": {
+    "crates/cargo-sunrise-mod/src/main.rs api.github.com": "Existing fork source URL; recorded baseline, no endpoint added by this sync.",
+    "crates/sunrise-client-render/src/mods_screen.rs bugs.mojang.com": "Existing fork source URL; recorded baseline, no endpoint added by this sync.",
+    "crates/sunrise-client-render/src/mods_screen.rs minecraft.net": "Existing fork source URL; recorded baseline, no endpoint added by this sync.",
+    "crates/sunrise-mod-package/src/index.rs github.com": "Existing fork source URL; recorded baseline, no endpoint added by this sync.",
+    "crates/sunrise-mod-package/src/index/registry.rs github.com": "Existing fork source URL; recorded baseline, no endpoint added by this sync.",
+    "crates/sunrise-port-pack/src/fetch.rs maven.neoforged.net": "Existing fork source URL; recorded baseline, no endpoint added by this sync.",
+    "crates/sunrise-port-pack/src/fetch.rs objects.githubusercontent.com": "Existing fork source URL; recorded baseline, no endpoint added by this sync.",
+    "crates/sunrise-port-pack/src/fetch.rs release-assets.githubusercontent.com": "Existing fork source URL; recorded baseline, no endpoint added by this sync."
+  }
+}
